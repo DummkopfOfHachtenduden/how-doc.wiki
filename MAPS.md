@@ -1,4 +1,35 @@
-**Multiplayer**
+# Singleplayer
+
+CODE     | Name                    | Index
+-------  | ----------------------- | -----
+CAMP     | Boot camp               | 0
+ESTU     | The War Foundation      | 1
+ROAD     | Routine Patrol          | 2
+TRENCH   | Trench Warfare          | 3
+DEVI     | Morning Glory!          | 4
+RUMBLE   | Island Invasion         | 5
+ZULUS    | Under Siege             | 6
+TWIN     | Communication Breakdown | 7
+SNIPER   | The Spying Game         | 8
+MASHED   | The Village People      | 9
+GUNS     | Bangers 'N' Mash        | 10
+LIBERATE | Saving Private Rind     | 11
+OASIS    | Just Deserts            | 12
+FJORDS   | Glacier Guns            | 13
+EYRIE    | Battle Stations         | 14
+BAY      | Fortified Swine         | 15
+MEDIX    | Over The Top            | 16
+BRIDGE   | Geneva Convention       | 17
+DESVAL   | I Spy…                  | 18
+SNAKE    | Chemical Compound       | 19
+EMPLACE  | Achilles Heal           | 20
+SUPLINE  | High And Dry            | 21
+KEEP     | Assassination           | 22
+TESTER   | Hero Warship            | 23
+FOOT     | Hamburger Hill          | 24
+FINAL    | Well, Well, Well!       | 25
+
+# Multiplayer
 
 CODE     | Name                    | Category                     
 -------  | ----------------------- | --------
