@@ -1,5 +1,5 @@
 CODE     | Description | Image
--------  |             | -----
+-------  | -           | -----
 W1W07PWW |             | -
 W1W07PPP |             | -
 W1W06_W_ |             | -
@@ -313,7 +313,7 @@ SNOWB    |             | -
 RELAX1   |             | -
 RELAX    |             | -
 MOONS    |             | -
-MACHI    |             7| -
+MACHI    |             | -
 LAMP     |             | -
 GATES    |             | -
 GATE     |             | -
